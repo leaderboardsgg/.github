@@ -6,8 +6,10 @@ We also have an [infosite](https://info.leaderboards.gg) that gives more details
 
 ## Repos
 
-* [Frontend](https://github.com/leaderboardsgg/leaderboard-site) - Nuxt
-* [Backend](https://github.com/leaderboardsgg/leaderboard-backend) - .NET
+We're moving to Codeberg! The links below will take you to the repos hosted there, except for the infosite:
+
+* [Frontend](https://codeberg.org/Leaderboardsgg/leaderboard-site) - Nuxt
+* [Backend](https://codeberg.org/Leaderboardsgg/leaderboard-backend) - .NET
     * Read the readme and the [contribution guidelines](github.com/leaderboardsgg/leaderboard-backend/wiki#for-contributing) to get started
 * [Infosite](https://github.com/leaderboardsgg/infosite) - Nuxt
-* [Admin site](https://github.com/leaderboardsgg/leaderboard-admin) - Vue
+* [Admin site](https://codeberg.org/Leaderboardsgg/leaderboard-admin) - Vue
